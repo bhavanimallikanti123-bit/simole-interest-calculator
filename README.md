@@ -1,4 +1,4 @@
-# simole-interest-calculator
+# simple-interest-calculator
 # Simple Interest Calculator
 
 This repository contains details about a **Simple Interest Calculator**.
